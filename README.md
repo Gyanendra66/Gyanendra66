@@ -1,17 +1,18 @@
 <h1 align="center">Hey there! I'm Gyanendra Singh 👋</h1>
 
 <p align="center">
-  <em>Developer from India 🇮🇳 building web apps and AI agents</em>
+  <em>Engineering student in India building coding benchmarks for AI agents, web apps and embedded projects</em>
 </p>
 
 ---
 
 ### 🧑‍💻 About Me
 
-- 🔭 Building **[Creator Adda](https://github.com/Gyanendra66/creator-adda)** — a marketplace for creative professionals
-- 🤖 Building **[rashan-order](https://github.com/Gyanendra66/rashan-order)** — a Claude skill that keeps a household grocery list and orders it from Blinkit, with UPI payment after final confirmation
+- 🧪 Building coding benchmark tasks that test AI agents: specifications, Docker environments, hidden tests and failure analysis
+- 🎓 B.Tech in Electronics and Communication Engineering, NIT Sikkim
+- 🤖 Built **[rashan-order](https://github.com/Gyanendra66/rashan-order)**, a Claude skill that keeps a grocery list and prepares the order for your approval
+- 🔭 Built **[Creator Adda](https://github.com/Gyanendra66/creator-adda)**, a demo marketplace for creative professionals
 - 🌱 Learning **React**, **TypeScript**, **Three.js**, **Firebase**, and **AI agent development**
-- 💬 Ask me about **Web Development**, **React**, **AI agents**, or **Creative Tech**
 - 📫 Reach me at **gyanendrasingh1066@gmail.com**
 
 ---
@@ -30,6 +31,7 @@
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
@@ -38,21 +40,8 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Creator Adda](https://github.com/Gyanendra66/creator-adda)** | Marketplace for creative professionals | React, TypeScript, Firebase |
+| **[Creator Adda](https://github.com/Gyanendra66/creator-adda)** | Demo marketplace for creative professionals | React, TypeScript, Firebase |
 | **[rashan-order](https://github.com/Gyanendra66/rashan-order)** [![tests](https://github.com/Gyanendra66/rashan-order/actions/workflows/test.yml/badge.svg)](https://github.com/Gyanendra66/rashan-order/actions/workflows/test.yml) | Claude skill: grocery list → Blinkit cart → UPI payment with final confirmation, on a schedule | Python, Claude skills |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gyanendra66&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=Gyanendra66&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gyanendra66&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="40%" />
-</p>
 
 ---
 
