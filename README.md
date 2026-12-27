@@ -8,7 +8,7 @@
 
 ### 🧑‍💻 About Me
 
-- 🧪 Building coding benchmark tasks that test AI agents: specifications, Docker environments, hidden tests and failure analysis
+- 🧪 Building coding benchmark tasks that test AI agents: specifications, Docker environments, hidden tests and failure analysis. Read the **[case study](https://github.com/Gyanendra66/agent-benchmark-case-study)**
 - 🎓 B.Tech in Electronics and Communication Engineering, NIT Sikkim
 - 🤖 Built **[rashan-order](https://github.com/Gyanendra66/rashan-order)**, a Claude skill that keeps a grocery list and prepares the order for your approval
 - 🔭 Built **[Creator Adda](https://github.com/Gyanendra66/creator-adda)**, a demo marketplace for creative professionals
@@ -40,6 +40,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[Agent benchmark case study](https://github.com/Gyanendra66/agent-benchmark-case-study)** | How I found an unfair test in a coding task for AI agents, with two small tools | Python, Docker |
 | **[Creator Adda](https://github.com/Gyanendra66/creator-adda)** | Demo marketplace for creative professionals | React, TypeScript, Firebase |
 | **[rashan-order](https://github.com/Gyanendra66/rashan-order)** [![tests](https://github.com/Gyanendra66/rashan-order/actions/workflows/test.yml/badge.svg)](https://github.com/Gyanendra66/rashan-order/actions/workflows/test.yml) | Claude skill: grocery list → Blinkit cart → UPI payment with final confirmation, on a schedule | Python, Claude skills |
 
